@@ -1,0 +1,117 @@
+.hero-carousel {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+/* one compact, card-like hero */
+.hero-slide {
+    position: relative;
+    height: 170px;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+@media (min-width: 768px) {
+    .hero-slide {
+        height: 200px;
+    }
+}
+
+/* background image */
+.hero-slide-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.05);
+    transition: transform 0.4s ease;
+}
+
+/* subtle zoom for active slide */
+.carousel-item.active .hero-slide-bg {
+    transform: scale(1.1);
+}
+
+/* dark gradient overlay so text is readable */
+.hero-slide-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.75) 0%,
+            rgba(0, 0, 0, 0.4) 45%,
+            rgba(0, 0, 0, 0.2) 100%);
+}
+
+/* content area */
+.hero-slide-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    padding: 0.9rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #fff;
+}
+
+/* chips row */
+.hero-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.hero-chip {
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+/* title & subtitle */
+.hero-title {
+    font-size: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.hero-subtitle {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+/* meta row */
+.hero-meta-pill {
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f5f5f5;
+}
+
+.hero-install-btn {
+    padding-inline: 0.9rem;
+    font-size: 0.8rem;
+}
+
+/* carousel dots */
+.hero-indicators {
+    margin-bottom: 0.2rem;
+}
+
+.hero-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border: none;
+}
+
+.hero-indicators .active {
+    background-color: #0d6efd;
+}

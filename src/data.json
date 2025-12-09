@@ -1,0 +1,410 @@
+[
+    {
+        "id": 1,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe7Qmm5LEpMXc4UxXZr3zSCHdvE-IL_AALZQ&s",
+        "title": "Ludo King",
+        "price": "Free",
+        "About": "Ludo King is a board game played between friends and family.A fun dice game",
+        "category": [
+            "Board",
+            "Offline"
+        ],
+        "rating": 4.0,
+        "Downloads": "1B+"
+    },
+    {
+        "id": 2,
+        "image": "https://play-lh.googleusercontent.com/mPwTGuu1it9A7V6e9l6XMhq24sInR7W34Wo2rfvHZYCZUqRBiDpV0775bnubd2Lt4g",
+        "title": "Candy Crush Soda Saga ",
+        "price": "Free",
+        "description": "Match and Blast Candies! Join the Match 3 & sugar rush Adventure: Jam & Cookie",
+        "category": [
+            "Puzzel",
+            "Offline",
+            "Single player"
+        ],
+        "rating": 4.5,
+        "Download": "50M+"
+    },
+    {
+        "id": 3,
+        "image": "https://play-lh.googleusercontent.com/2TOwtdo3fcRQVnMo3Y-lqpK514490ZfztM-9J5XkbZ9E1hmxrfahQQawgH38Ojf7U9g",
+        "title": "Wordscapes",
+        "price": "Free",
+        "description": "limbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+        "category": [
+            "Board",
+            "Puzzel",
+            "Offline",
+            "Single player"
+        ],
+        "rating": 3.5,
+        "Download": "100M+"
+    },
+    {
+        "id": 4,
+        "image": "https://play-lh.googleusercontent.com/9jnLLNWl7ppLZSRxydZnu2rqfl7oxo876_SR_TcumZnpis7NgZXRV4-GvDNG3fKRa20",
+        "title": "  Arrows-Puzzel Escape",
+        "price": "Free",
+        "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
+        "category": [
+            "Logic",
+            "Offline",
+            "Single player"
+        ],
+        "rating": 4.7,
+        "Download": "1M+"
+    },
+    {
+        "id": 5,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTvCd4TiBYcr0IP4hjv0m5qpE14jvlI8tLUw&s",
+        "title": "Fruit Merge",
+        "price": "Free",
+        "description": "Get into the fruit drop Adventure!Merge fruits to create giant ones",
+        "category": [
+            "Offline",
+            "Single player"
+        ],
+        "rating": 4.9,
+        "Downloads": "10B+"
+    },
+    {
+        "id": 6,
+        "image": "https://play-lh.googleusercontent.com/H22byxxe96f_k-uD-G5b1el8Vl2-Q0nlfKcfCWVnyxGFuzw5MEbq4lzRkhj71MnEJAw",
+        "title": "Solitaire-Classic Card",
+        "price": "Free",
+        "description": "Relax Now!The most Addictive Classic solitaire card games for you!",
+        "category": [
+            "Card",
+            "Logic",
+            "Offline"
+        ],
+        "rating": 4.4,
+        "Downloads": "12B+"
+    },
+    {
+        "id": 7,
+        "image": "https://play-lh.googleusercontent.com/t8VJAWO7ioG9uGhkPOs7q7ZfKjigeMGFBq134VJKLVU_jKDn9VEz9Oqg1iXQ9axI7aE",
+        "title": "Hitman Sniper",
+        "price": "25$",
+        "description": "sniper and discover the most compelling sniper experience on mobile.",
+        "category": [
+            "Sniping",
+            "Action",
+            "Offline"
+        ],
+        "rating": 4.7,
+        "Downloads": "100k+"
+    },
+    {
+        "id": 8,
+        "image": "https://www.pngplay.com/wp-content/uploads/11/Grand-Theft-Auto-San-Andreas-Logo-PNG-Images-HD.png",
+        "title": "Grand Theft Auto: San Andreas",
+        "price": "8$",
+        "description": "GTA: SA takes you on the epic journey of Carl Johnson, the protagonist and the second-in-command of the street gang of Grove Street Families.",
+        "category": [
+            "Action",
+            "Snipper",
+            "Offline",
+            "Single player"
+        ],
+        "rating": 4.5,
+        "Downloads": "1.2k+"
+    },
+    {
+        "id": 9,
+        "image": "https://play-lh.googleusercontent.com/bEYD4ukxJcllVzz36g05Akx6IRkcs5sYnuaR5hbGunO32Njx-eoEdGIeN00fGlgzmHM",
+        "title": "Cooking Madness",
+        "price": "Free",
+        "description": "Cooking Madness brings out your inner crazy chef in this cool restaurent game",
+        "category": [
+            "Cooking",
+            "Offline",
+            "Single player"
+        ],
+        "rating": 4.5,
+        "Downloads": "100M+"
+    },
+    {
+        "id": 10,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTksDjnunHhMBJuv88KfE5i1spQTMVWA8IT8w&s",
+        "title": "Goods Sort-Sorting Games",
+        "price": "Free",
+        "description": "Goods Triple creates match triple goods fun of vending sort in closet sort",
+        "category": [
+            "Puzzel",
+            "Single player",
+            "Offline"
+        ],
+        "rating": 4.6,
+        "Downloads": "10M+"
+    },
+    {
+        "id": 11,
+        "image": "https://play-lh.googleusercontent.com/H_VVVQduGJEUfofF5YPszdTJVqqT46SoY-B9fIGxWHPCBH5gPGDtvbGgs3qebzNFdrS_",
+        "title": "Ajio Online Shopping App",
+        "price": "Free",
+        "description": "Ajio Rush Delivery:Get select products delivered within 4-6 hrs in eligible pincode for a faster shopping experience",
+        "category": [
+            "Shopping",
+            "Delivery"
+        ],
+        "rating": 4.4,
+        "Downloads": "10M+"
+    },
+    {
+        "id": 12,
+        "image": "https://play-lh.googleusercontent.com/1Ns1T_qN0pEXMvZeZ5lQNAR8z4blP7ce2J2Nn5doXvt2T1g_W7VMORdWHaApkOooupI",
+        "title": "Amazon India Shopping",
+        "price": "Free",
+        "description": "Ai-assisted shopping app:Shop groceries,beauty,fashion.Pay bills & use upi",
+        "category": [
+            "Shopping",
+            "Entertainment",
+            "Bussiness",
+            "Delivery"
+        ],
+        "rating": 4.2,
+        "Downloads": "500M+"
+    },
+    {
+        "id": 13,
+        "image": "https://play-lh.googleusercontent.com/kXJYGrvy4pvHwzw6tMgf-KPthnPDg4RvvoOTgffwSuHCUL63WVxaj3ojX3ADBS0UiD0",
+        "title": "Blinkit:Groceries in 10 Mintues",
+        "price": "Free",
+        "description": "Orders Fruits,Vegetables,Groceries and more in 10 minutes",
+        "category": [
+            "Delivery",
+            "Shopping"
+        ],
+        "rating": 4.6,
+        "Downloads": "100M+"
+    },
+    {
+        "id": 14,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/2048px-Spotify_App_Logo.svg.png",
+        "title": "Spotify:Music and Podcasts",
+        "price": "Free",
+        "description": "Listen to songs play podcasts,Create playlists and discover music you'll love",
+        "category": [
+            "Andriod Auto",
+            "Entertainment"
+        ],
+        "rating": 4.0,
+        "Downloads": "1B+"
+    },
+    {
+        "id": 15,
+        "image": "https://play-lh.googleusercontent.com/bYtqbOcTYOlgc6gqZ2rwb8lptHuwlNE75zYJu6Bn076-hTmvd96HH-6v7S0YUAAJXoJN",
+        "title": "WhatsApp Messenger",
+        "price": "Free",
+        "description": "Simple,Reliable,Private",
+        "category": [
+            "Andriod Auto",
+            "Communication",
+            "Bussiness"
+        ],
+        "rating": 4.7,
+        "Downloads": "10B+"
+    },
+    {
+        "id": 16,
+        "image": "https://static.vecteezy.com/system/resources/previews/018/930/415/non_2x/instagram-logo-instagram-icon-transparent-free-png.png",
+        "title": "Instagram",
+        "price": "Free",
+        "description": "Create & Share photos,stories & reels with friends you love",
+        "category": [
+            "Andriod Auto",
+            "Communication",
+            "Bussiness"
+        ],
+        "rating": 4.1,
+        "Downloads": "20B+"
+    },
+    {
+        "id": 17,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3GyyMW1Lu5C3wtrNBOFIXxyGyElzZxDpnMA&s",
+        "title": "Uber-Driver:Drive & Deliver",
+        "price": "Free",
+        "description": "Earn Money with the driver & delivery partner app for Uber,Ubereats & Postmates.",
+        "category": [
+            "Andriod Auto",
+            "Bussiness"
+        ],
+        "rating": 4.4,
+        "Downloads": "100M+"
+    },
+    {
+        "id": 18,
+        "image": "https://img.freepik.com/premium-vector/art-illustration_1166422-336.jpg?semt=ais_hybrid&w=740&q=80",
+        "title": "YouTube",
+        "price": "Free",
+        "description": "Enjoy your favorite videos and channels with the official YouTube app. ",
+        "category": [
+            "Bussiness",
+            "Entertainment"
+        ],
+        "rating": 4.1,
+        "Downloads": "10B+"
+    },
+    {
+        "id": 19,
+        "image": "https://static.vecteezy.com/system/resources/thumbnails/012/871/376/small/zoom-logo-in-blue-colors-meetings-app-logotype-illustration-free-png.png",
+        "title": "Zoom Workplace",
+        "price": "Free",
+        "description": "Work happy with Ai Campanion",
+        "category": [
+            "Bussiness",
+            "Communication",
+            "Andriod Auto"
+        ],
+        "rating": 4.1,
+        "Downloads": "1B+"
+    },
+    {
+        "id": 20,
+        "image": "https://play-lh.googleusercontent.com/ymXDmYihTOzgPDddKSvZRKzXkboAapBF2yoFIeQBaWSAJmC9IUpSPKgvfaAgS5yFxQ",
+        "title": "Swiggy:Food Instamart Dineout",
+        "price": 12.99,
+        "description": "Online Food Delivery & Exciting Dineout Details & Groceries deliverd in just 10 Minutes",
+        "category": [
+            "Delivery",
+            "Shopping"
+        ],
+        "rating": 4.5,
+        "Downloads": "100M+"
+    },
+    {
+        "id": 21,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Atomic_habits.jpg",
+        "title": "Atomic Habits",
+        "price": 9.99,
+        "description": "A practical guide to building good habits and breaking bad ones using small, consistent changes.",
+        "category": [
+            "Motivation",
+            "Productivity"
+        ],
+        "rating": 4.8,
+        "Downloads": "50M+"
+    },
+    {
+        "id": 22,
+        "image": "https://richdad.com/wp-content/uploads/2025/11/flat-book-cover-rich-dad-poor-dad-25th.png",
+        "title": "Rich Dad Poor Dad",
+        "price": "Free",
+        "description": "Learn personal finance basics through the contrasting money mindsets of two fathers.",
+        "category": [
+            "Finance",
+            "Education"
+        ],
+        "rating": 4.6,
+        "Downloads": "40M+"
+    },
+    {
+        "id": 23,
+        "image": "https://play.google.com/books/publisher/content/images/frontcover/G2qxDwAAQBAJ?fife=w240-h345",
+        "title": "Think Like a Monk",
+        "price": "Free",
+        "description": "Jay Shetty shares timeless wisdom to reduce stress and build inner peace.",
+        "category": [
+            "Motivation",
+            "Productivity",
+            "Spirituality"
+        ],
+        "rating": 4.5,
+        "Downloads": "20M+"
+    },
+    {
+        "id": 24,
+        "image": "https://cdn.kobo.com/book-images/abc06bac-de97-41cf-8dfb-403077d6cd0b/353/569/90/False/the-psychology-of-money-15.jpg",
+        "title": "The Psychology of Money",
+        "price": "Free",
+        "description": "Explains how behavior and mindset influence financial success more than intelligence.",
+        "category": [
+            "Finance",
+            "Psychology",
+            "Education"
+        ],
+        "rating": 4.7,
+        "Downloads": "30M+"
+    },
+    {
+        "id": 25,
+        "image": "https://play.google.com/books/publisher/content/images/frontcover/4UCnDQAAQBAJ?fife=w240-h345",
+        "title": "Ikigai",
+        "price": "Free",
+        "description": "Discover the secret of a long, happy life from the Japanese philosophy of Ikigai.",
+        "category": [
+            "Lifestyle",
+            "Productivity"
+        ],
+        "rating": 4.4,
+        "Downloads": "25M+"
+    },
+    {
+        "id": 26,
+        "image": "https://imgv2-1-f.scribdassets.com/img/word_document/254663574/original/979860e40d/1?v=1",
+        "title": "The Alchemist",
+        "price": "8$",
+        "description": "A magical story about following your dreams and listening to your heart.",
+        "category": [
+            "Fiction",
+            "Adventure"
+        ],
+        "rating": 4.6,
+        "Downloads": "60M+"
+    },
+    {
+        "id": 27,
+        "image": "https://play.google.com/books/publisher/content/images/frontcover/lZpFCgAAQBAJ?fife=w240-h345",
+        "title": "Deep Work",
+        "price": "9.49$",
+        "description": "A guide to focused success in a distracted world.",
+        "category": [
+            "Productivity",
+            "Motivation",
+            "Productivity"
+        ],
+        "rating": 4.5,
+        "Downloads": "15M+"
+    },
+    {
+        "id": 28,
+        "image": "https://play.google.com/books/publisher/content/images/frontcover/FmyBAwAAQBAJ?fife=w240-h345",
+        "title": "Sapiens",
+        "price": "Free",
+        "description": "Explores the history of humankind from ancient times to the modern world.",
+        "category": [
+            "Education",
+            "Productivity"
+        ],
+        "rating": 4.7,
+        "Downloads": "35M+"
+    },
+    {
+        "id": 29,
+        "image": "https://5.imimg.com/data5/SELLER/Default/2023/3/TU/SZ/UF/147952517/new-product-500x500.jpeg",
+        "title": "Wings of Fire",
+        "price": "Free",
+        "description": "An inspirational autobiography of Dr. A. P. J. Abdul Kalam.",
+        "category": [
+            "Biography",
+            "Motivation"
+        ],
+        "rating": 4.8,
+        "Downloads": "45M+"
+    },
+    {
+        "id": 30,
+        "image": "https://play-lh.googleusercontent.com/xZs_53RaXlrR90EDRPtfT54AEbsw2rxR2nXdfYtZHVyT7WExHQ8-Y-_uplt7xwrRXsIdAJ6llBBs_DbYXLg",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "price": "12$",
+        "description": "The magical journey of a young wizard discovering his destiny.",
+        "category": [
+            "Adventure",
+            "Fiction"
+        ],
+        "rating": 4.9,
+        "Downloads": "100M+"
+    }
+]
